@@ -1,0 +1,28 @@
+[package]
+name = "react-doc-core"
+version = "0.1.0"
+edition = "2024"
+description = "The local backend of react-doc in Rust: the asset layer and the frontend objects as react-doc keeps them on disk"
+
+[lib]
+name = "react_doc_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "react-doc-core"
+path = "src/bin/react-doc-core.rs"
+
+[dependencies]
+base64 = "0.23.1"
+chrono = { version = "0.4.46", default-features = false, features = ["clock", "std"] }
+serde = { version = "1.0.230", features = ["derive"] }
+# preserve_order: a file is written with its keys in the order they are said
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+serde_yaml = "0.9.34"
+sha1 = "0.10"
+tiny_http = { version = "0.12.0", optional = true }
+
+[features]
+default = []
+# the http server of the command line (react-doc-core serve): the routes of the development server
+server = ["dep:tiny_http"]

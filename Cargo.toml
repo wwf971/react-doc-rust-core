@@ -1,0 +1,11 @@
+# react-doc-core-rust: the local backend of react-doc written in Rust (doc/core.md). The library that
+# holds every capability (core/), its command line and its http server (core/src/bin/).
+[workspace]
+resolver = "2"
+members = ["core"]
+
+[profile.release]
+overflow-checks = true
+opt-level = 3
+lto = "thin"
+strip = true

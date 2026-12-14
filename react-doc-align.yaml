@@ -1,0 +1,19 @@
+# The commit of the react-doc main project this core is consistent with (AGENTS.md#aligned-to-one-commit).
+# Rewritten by whoever aligns the core again; every commit of this repository names the commit it
+# is consistent with in its message.
+reactDoc:
+  commit: ef7d7d075a10c6e027ad2828efec287021fa1cae
+  commitShort: ef7d7d0
+  subject: support phone layout in portals
+  date: "2026-12-11T16:29:05+09:00"
+  # The core was written against the working tree of that checkout on 2026-12-12, which had changes
+  # not yet committed, some of them in files the core mirrors (the item features: `feature` of an
+  # item). So the core is consistent with this commit PLUS those changes; once react-doc commits
+  # them, record that commit here and set isCheckoutDirty to false.
+  isCheckoutDirty: true
+  dirtyFileMirroredList:
+    - main/frontend/plugin/doc-asset-server.ts
+    - main/frontend/plugin/doc-asset-storage.ts
+    - main/frontend/plugin/doc-asset-store.ts
+    - main/frontend/src/lib/doc-asset-feature.js      # new, untracked
+# what of react-doc the core mirrors, file by file: doc/core_status.md
